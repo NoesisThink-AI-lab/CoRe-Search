@@ -1,520 +1,687 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
-
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
-  <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
-  <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
-    "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
-    ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
-  }
-  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoRe-Search — Breaking the Homogenization Trap in Adaptive LLM Test-Time Scaling</title>
+  <meta name="description" content="When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
 
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>CoRe-Search</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#method">Method</a>
+        <a href="#theory">Theory</a>
+        <a href="#results">Results</a>
+        <a href="#cases">Case Studies</a>
+        <a href="#bibtex">BibTeX</a>
+      </nav>
+    </div>
+  </header>
 
-  <!-- Scroll to Top Button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div class="venue-badge">
+        <span>NoesisThink-AI Lab</span>
+        <span class="pill-sep">·</span>
+        <span>arXiv:2612.44885</span>
       </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
+      <h1 class="title">
+        When Confidence Short-Circuits Exploration
+        <span class="title-sub">Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling</span>
+      </h1>
+
+      <div class="authors">
+        <span class="lead">Jiahao Yuan<sup>†</sup></span>,
+        Ziyang Wang,
+        Chunhang Zheng,
+        Jinyang Wu,
+        Siyu Yan,
+        Xinglin Wang,
+        Zhiqing Cui,
+        Hanqing Wang,
+        Yue Wang,
+        Kai Ma
+      </div>
+      <div class="author-notes">
+        <sup>†</sup> Project Lead &nbsp;·&nbsp;
+        Contact: <a href="mailto:jhyuan.cs@gmail.com">jhyuan.cs@gmail.com</a>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://arxiv.org/pdf/2612.44885" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Paper (PDF)
         </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
+        <a class="btn" href="https://arxiv.org/abs/2612.44885" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          arXiv (2612.44885)
         </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
+        <a class="btn" href="https://github.com/NoesisThink-AI-lab/CoRe-Search" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          Code &amp; Repo
+        </a>
+        <a class="btn" href="#bibtex">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          BibTeX
         </a>
       </div>
-    </div>
-  </div>
 
-  <main id="main-content">
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
-
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
-
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
-
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <div class="tldr-box">
+        <strong>TL;DR:</strong> Mode-seeking post-training traps LLMs in confident dead-ends—blinding entropy and consensus gates (the <em>homogenization trap</em>).
+        <strong>CoRe-Search</strong> is a training-free unified tree search framework that uses cross-distribution divergence against an uncollapsed reference LLM to detect silent collapse, forks brief opening pivots alongside an intact policy anchor, and shields new branches across a protected horizon—delivering up to <strong>3×</strong> higher planning solve rates, <strong>−45%</strong> math tree tokens, and <strong>+17.0 pp</strong> on frontier black-box APIs.
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
+  <!-- Key Highlights + Abstract & Fig 1 -->
+  <section id="abstract" class="band">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-val">3.0×</div>
+          <div class="metric-label">Planning Solve Rate</div>
+          <div class="metric-note">18.0% vs. 6.0% Full Tree on Qwen3-8B BlocksWorld</div>
+        </div>
+        <div class="metric-card teal">
+          <div class="metric-val teal">−45%</div>
+          <div class="metric-label">Math Tree Token Cost</div>
+          <div class="metric-note">12.4M vs. 22.5M tokens while matching Full Tree (77.0%)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">+17.0 pp</div>
+          <div class="metric-label">BeyondAIME (DS-V4.1)</div>
+          <div class="metric-note">68.0% vs. 51.0% i.i.d. SC with 21% fewer calls than Always-On</div>
+        </div>
+        <div class="metric-card warn">
+          <div class="metric-val warn">1.8–3.5×</div>
+          <div class="metric-label">Lower Silent Collapse</div>
+          <div class="metric-note">Cuts FCSR across MATH, AIME, LiveCodeBench &amp; WildBench</div>
+        </div>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
-}</code></pre>
+
+      <div class="intro-split">
+        <div>
+          <span class="section-kicker">Motivation &amp; Abstract</span>
+          <h2 class="section-title">The Homogenization Trap</h2>
+          <div class="abstract-card">
+            <p>
+              Adaptive test-time scaling allocates extra compute only under LLM uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus.
+            </p>
+            <p>
+              Formalizing this failure across allocation, proposal generation, and pruning as the <em>homogenization trap</em>, we prove that single-policy output gates cannot separate deterministic steps from confident collapse, whereas floored forward divergence against an uncollapsed reference LLM restores separability.
+            </p>
+            <p>
+              We present <strong>CoRe-Search</strong>, a training-free framework over unified reasoning trees that triggers expansion via a parallel reference prefill or black-box probe, forks a brief opening pivot alongside an intact policy anchor, and shields new branches across a protected horizon. Across planning, math, code, and open-ended benchmarks on white-box checkpoints and commercial black-box APIs, CoRe-Search improves accuracy while cutting token and API-call budgets.
+            </p>
+          </div>
+        </div>
+
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="assets/figs/fig1_intro.png" alt="Figure 1: The Homogenization Trap" />
+          <figcaption>
+            <strong>Figure 1: The Homogenization Trap.</strong> Confident wrong modes mimic deterministic steps in low entropy and high consensus, short-circuiting single-policy adaptive gates. Cross-distribution probing restores separability.
+            <span class="zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
+      </div>
     </div>
-</section>
-<!--End BibTex citation -->
+  </section>
 
+  <!-- Method -->
+  <section id="method" class="band soft">
+    <div class="container">
+      <span class="section-kicker">Framework</span>
+      <h2 class="section-title">CoRe-Search: Breaking Three Coupled Locks</h2>
+      <p class="section-sub">
+        A single training-free architecture over unified reasoning trees (covering both depth-<em>D</em> tree search and depth-1 parallel scaling) that addresses allocation, proposal generation, and pruning jointly.
+      </p>
 
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
+      <figure class="figure-card" style="margin-top: 0;">
+        <img src="assets/figs/fig2_overview.png" alt="Figure 2: CoRe-Search Overview" />
+        <figcaption>
+          <strong>Figure 2: CoRe-Search framework overview.</strong>
+          A parallel reference prefill (white-box) or cross-family probe (black-box) triggers selective branching only where forward divergence flags potential mode erasure, injecting a brief opening pivot alongside an untouched policy anchor and protecting the branch across horizon <em>h</em><sub>protect</sub>.
+          <span class="zoom-hint">(Click to zoom)</span>
+        </figcaption>
+      </figure>
 
+      <div class="stages-grid">
+        <div class="stage-card">
+          <div class="stage-tag">Lock 1 · Allocation</div>
+          <h3>Cross-Distribution Gating</h3>
           <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
+            Single-policy entropy and self-consistency collapse on confident wrong states. Floored forward divergence <code>D_fwd</code> and erasure mass <code>M_eras</code> against an uncollapsed reference LLM separate deterministic steps from confident collapse.
           </p>
-
+        </div>
+        <div class="stage-card teal">
+          <div class="stage-tag">Lock 2 · Proposals</div>
+          <h3>Anchored Pivot Forking</h3>
+          <p>
+            I.i.d. resampling from a collapsed policy repeats the same dead-end. CoRe-Search forks a brief opening pivot from the reference prior while keeping an intact policy anchor—restoring erased strategies without losing <em>k</em>=1 sharpness.
+          </p>
+        </div>
+        <div class="stage-card warn">
+          <div class="stage-tag">Lock 3 · Pruning</div>
+          <h3>Protected Horizon Shielding</h3>
+          <p>
+            Process reward models and heuristics suffer from <em>verifier typicality bias</em>, rejecting 14.1% of valid off-policy forks prematurely. Shielding newly forked branches over horizon <code>h_protect</code> lets non-monotonic recovery mature.
+          </p>
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- Theory & Diagnosis -->
+  <section id="theory" class="band">
+    <div class="container">
+      <span class="section-kicker">RQ1 · Theoretical &amp; Empirical Diagnosis</span>
+      <h2 class="section-title">Why Single-Policy Gates Go Blind</h2>
+      <p class="section-sub">
+        Post-training trades strategic diversity (<em>N</em><sub>eff</sub>) for single-pass sharpness—causing Pass@<em>k</em> stagnation and driving false-confident skip rates (FCSR) past 50%–100%.
+      </p>
+
+      <figure class="figure-card" style="margin-top: 0;">
+        <img src="assets/figs/fig3_rq1_theory.png" alt="Figure 3: RQ1 Theory Verification" />
+        <figcaption>
+          <strong>Figure 3: Support restoration reverses Pass@<em>k</em> stagnation and verifies Theorems 1–2.</strong>
+          <strong>(a)</strong> On MATH (Hard, <em>k</em>=1…64), Base overtakes Zero-RLVR at <em>k</em>≥32, while anchored CoRe-Search beats SFT from <em>k</em>=8 (88.0% at <em>k</em>=64).
+          <strong>(b)</strong> On low-entropy BlocksWorld states (Qwen3-8B), policy entropy stays flat and PW-LR reverses rank, whereas floored <em>D</em><sub>fwd</sub><sup>dec</sup> cleanly separates deterministic, sharpened, and collapsed states.
+          <strong>(c)</strong> On BlocksWorld (Qwen3-8B), CoRe-Search reaches 14.0% at 0.63× calls vs. 6.0% Full Tree.
+          <span class="zoom-hint">(Click to zoom)</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Main Results with Interactive Tabs -->
+  <section id="results" class="band soft">
+    <div class="container">
+      <span class="section-kicker">RQ2 – RQ4 · Benchmarks</span>
+      <h2 class="section-title">Experimental Results</h2>
+      <p class="section-sub">
+        Evaluated across planning, competition math, code generation, and open-ended instruction following on 1.5B–8B open-weight models and frontier commercial APIs.
+      </p>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="res-tree">Depth-D Tree Search</button>
+        <button class="tab-btn" data-tab="res-blackbox">Commercial Black-Box APIs</button>
+        <button class="tab-btn" data-tab="res-parallel">Depth-1 Parallel Scaling</button>
+        <button class="tab-btn" data-tab="res-ablation">Gate &amp; Typicality Ablations</button>
+      </div>
+
+      <!-- Tab 1: Depth-D Tree Search -->
+      <div id="res-tree" class="tab-panel active">
+        <div class="table-wrap">
+          <table class="results">
+            <thead>
+              <tr>
+                <th>Method (k=3, B=3)</th>
+                <th>BlocksWorld (Llama-3.1)<br/>Acc ↑ / FCSR ↓</th>
+                <th>BlocksWorld (Qwen3)<br/>Acc ↑ / BER ↑</th>
+                <th>BlocksWorld (Black-Box)<br/>Acc ↑ / BER ↑</th>
+                <th>AIME<br/>Acc ↑ / Tok ↓</th>
+                <th>MATH<br/>Acc ↑ / Tok ↓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Single Chain</td>
+                <td>2.0 / 1.00</td>
+                <td>6.0 / —</td>
+                <td>6.0 / —</td>
+                <td>18.3 / <strong>0.62M</strong></td>
+                <td>70.6 / <strong>2.56M</strong></td>
+              </tr>
+              <tr class="group-row"><td colspan="6">Uniform / Unselective Tree Search</td></tr>
+              <tr>
+                <td>Full Tree (ToT-BS)</td>
+                <td>24.0 / <strong>.00</strong></td>
+                <td>6.0 / 8.2</td>
+                <td>6.7 / 8.9</td>
+                <td><strong>20.0</strong> / 4.81M</td>
+                <td>77.2 / 22.5M</td>
+              </tr>
+              <tr>
+                <td>FETCH</td>
+                <td>23.3 / <strong>.00</strong></td>
+                <td>6.0 / 8.0</td>
+                <td>6.0 / 8.2</td>
+                <td><strong>20.0</strong> / 4.32M</td>
+                <td>77.8 / 18.6M</td>
+              </tr>
+              <tr>
+                <td>Multi-Temp (0.5 / 0.9 / 1.3)</td>
+                <td>22.7 / <strong>.00</strong></td>
+                <td>6.0 / 9.7</td>
+                <td>6.0 / 10.3</td>
+                <td>13.3 / 3.18M</td>
+                <td>76.8 / 19.0M</td>
+              </tr>
+              <tr>
+                <td>SC-MCTS* Div-Scorer</td>
+                <td>24.7 / <strong>.00</strong></td>
+                <td>6.0 / 6.7</td>
+                <td>7.3 / 7.6</td>
+                <td>16.7 / 5.06M</td>
+                <td>76.8 / 23.8M</td>
+              </tr>
+              <tr>
+                <td>Always Fork (w/o Lock 1)</td>
+                <td>33.3 / <strong>.00</strong></td>
+                <td><strong>18.0</strong> / 41.0</td>
+                <td><strong>83.3</strong> / 86.9</td>
+                <td>15.0 / 4.30M</td>
+                <td><strong>79.8</strong> / 19.8M</td>
+              </tr>
+              <tr class="group-row"><td colspan="6">Single-Policy Adaptive Gates</td></tr>
+              <tr>
+                <td>EGB (Entropy Gate)</td>
+                <td>3.3 / .82</td>
+                <td>5.3 / 0.0</td>
+                <td>4.0 / —</td>
+                <td>8.3 / 1.13M</td>
+                <td>73.0 / 7.31M</td>
+              </tr>
+              <tr>
+                <td>UAA</td>
+                <td>2.7 / .92</td>
+                <td>5.3 / —</td>
+                <td>6.0 / 58.3</td>
+                <td>11.7 / 0.98M</td>
+                <td>74.6 / 6.75M</td>
+              </tr>
+              <tr>
+                <td>CiT (BN-DP)</td>
+                <td>2.0 / .87</td>
+                <td>4.7 / 13.6</td>
+                <td>4.0 / 15.4</td>
+                <td>13.3 / 2.44M</td>
+                <td>70.6 / 8.62M</td>
+              </tr>
+              <tr>
+                <td>CiT (BN-SC)</td>
+                <td>2.7 / .88</td>
+                <td>6.7 / <strong>100.0</strong></td>
+                <td>6.0 / <strong>100.0</strong></td>
+                <td>15.0 / 3.95M</td>
+                <td>77.4 / 15.6M</td>
+              </tr>
+              <tr class="group-row"><td colspan="6">Cross-Distribution Selective Tree Search</td></tr>
+              <tr>
+                <td>Random Gate (+Fork, exact ρ)</td>
+                <td>33.7 / .05</td>
+                <td>15.7 / 41.4</td>
+                <td>38.7 / 90.3</td>
+                <td>18.3 / 1.93M</td>
+                <td>76.0 / 11.9M</td>
+              </tr>
+              <tr class="ours-plus">
+                <td>CoRe-Search (Ours)</td>
+                <td><strong>35.3</strong> / .03</td>
+                <td><strong>18.0</strong> / 43.1</td>
+                <td>35.3 / 90.0</td>
+                <td>16.7 / 3.10M</td>
+                <td>77.0 / <span class="delta-up">12.4M (−45%)</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-caption">
+            <strong>Table 2 summary:</strong> Proposal homogenization—not search width—is the bottleneck. Single-policy gates collapse to 2–6% on planning, whereas CoRe-Search achieves 35.3% / 18.0% on BlocksWorld and matches Full Tree on MATH at 45% lower token cost.
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Commercial Black-Box APIs -->
+      <div id="res-blackbox" class="tab-panel">
+        <div class="table-wrap">
+          <table class="results">
+            <thead>
+              <tr>
+                <th>Method (K=4)</th>
+                <th>AIME (DeepSeek-V4.1)<br/>Acc ↑ / Calls ↓ / E2E ↓</th>
+                <th>BeyondAIME (DS-V4.1)<br/>Acc ↑ / Calls ↓</th>
+                <th>AIME (GPT-6.1-sol)<br/>Acc ↑ / Calls ↓</th>
+                <th>LiveCodeBench<br/>P@1 ↑</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Single-CoT</td>
+                <td>63.3 / <strong>1.00</strong> / <strong>1.91k</strong></td>
+                <td>46.0 / <strong>1.00</strong></td>
+                <td>95.0 / <strong>1.00</strong></td>
+                <td>38.8</td>
+              </tr>
+              <tr>
+                <td>CiT (BN-DP)</td>
+                <td>61.7 / 4.37 / 8.56k</td>
+                <td>51.0 / 4.93</td>
+                <td>96.7 / 2.07</td>
+                <td>57.5</td>
+              </tr>
+              <tr>
+                <td>Adaptive-SC</td>
+                <td>63.3 / 3.12 / 7.04k</td>
+                <td>51.0 / 3.49</td>
+                <td>96.7 / 2.20</td>
+                <td>61.3</td>
+              </tr>
+              <tr>
+                <td>Full i.i.d. SC</td>
+                <td>63.3 / 4.28 / 8.79k</td>
+                <td>51.0 / 4.29</td>
+                <td>96.7 / 4.03</td>
+                <td>61.3</td>
+              </tr>
+              <tr class="group-row"><td colspan="5">Cross-Family Probing (No Logit / Temperature Access Needed)</td></tr>
+              <tr>
+                <td>Random Cross-Family</td>
+                <td>68.1 / 2.91 / 4.63k</td>
+                <td>59.4 / 3.31</td>
+                <td>96.4 / 2.84</td>
+                <td><strong>93.8</strong></td>
+              </tr>
+              <tr>
+                <td>Always-On Cross-Family</td>
+                <td><strong>73.3</strong> / 4.27 / 7.66k</td>
+                <td><strong>68.0</strong> / 4.21</td>
+                <td><strong>98.3</strong> / 4.02</td>
+                <td><strong>93.8</strong></td>
+              </tr>
+              <tr class="ours-plus">
+                <td>CoRe-Search (Ours)</td>
+                <td><strong>73.3</strong> <span class="delta-up">(+10.0)</span> / 3.07 / 5.69k</td>
+                <td><strong>68.0</strong> <span class="delta-up">(+17.0)</span> / 3.39</td>
+                <td><strong>98.3</strong> / 2.85</td>
+                <td><strong>93.8</strong> <span class="delta-up">(+32.5)</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-caption">
+            <strong>Table 4 summary:</strong> Mutual cross-family probing between DeepSeek-V4.1 and GPT-6.1-sol matches Always-On accuracy (+10.0 to +17.0 pp over i.i.d. SC on math; 93.8% vs. 61.3% on LCB) while saving 19–29% API calls.
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Parallel Scaling -->
+      <div id="res-parallel" class="tab-panel">
+        <div class="table-wrap">
+          <table class="results">
+            <thead>
+              <tr>
+                <th>Method (D=1 Parallel Scaling)</th>
+                <th>MATH (7B Prior)<br/>Acc ↑ / FCSR ↓</th>
+                <th>MATH (1.5B Prior)<br/>Acc ↑ / FCSR ↓</th>
+                <th>AIME<br/>Acc ↑ / Out ↓</th>
+                <th>LiveCodeBench<br/>P@1 ↑ / FCSR ↓</th>
+                <th>WildBench<br/>Score ↑ / N<sub>eff</sub> ↑</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Single-CoT</td>
+                <td>66.0 / 1.00</td>
+                <td>66.0 / 1.00</td>
+                <td>11.7 / 0.94k</td>
+                <td>31.7 / 1.00</td>
+                <td>4.32 / 1.00</td>
+              </tr>
+              <tr class="group-row"><td colspan="6">Consensus / Vote-Only Selection</td></tr>
+              <tr>
+                <td>EGB (Vote)</td>
+                <td>69.0 / .612</td>
+                <td>69.0 / .612</td>
+                <td>15.0 / <strong>2.74k</strong></td>
+                <td>36.5 / .447</td>
+                <td>4.37 / 1.22</td>
+              </tr>
+              <tr>
+                <td>DeepConf (Vote)</td>
+                <td>71.4 / .412</td>
+                <td>71.4 / .412</td>
+                <td>15.0 / 2.95k</td>
+                <td><strong>38.9</strong> / .439</td>
+                <td>4.39 / 1.20</td>
+              </tr>
+              <tr>
+                <td>Adaptive-SC (Vote)</td>
+                <td><strong>74.6</strong> / .459</td>
+                <td><strong>74.6</strong> / .459</td>
+                <td>20.0 / 6.54k</td>
+                <td>35.9 / .842</td>
+                <td>4.36 / 1.24</td>
+              </tr>
+              <tr class="ours-pol">
+                <td>CoRe (Gate + i.i.d., Vote)</td>
+                <td>73.8 / <strong>.224</strong></td>
+                <td>73.8 / <strong>.218</strong></td>
+                <td>21.7 / 5.47k</td>
+                <td>37.1 / <strong>.237</strong></td>
+                <td>4.39 / 1.25</td>
+              </tr>
+              <tr class="ours-plus">
+                <td>CoRe-Search (D=1, Vote)</td>
+                <td>72.4 / <strong>.224</strong></td>
+                <td>73.6 / <strong>.218</strong></td>
+                <td><strong>23.3</strong> / 5.09k</td>
+                <td>32.9 / <strong>.237</strong></td>
+                <td><strong>4.46</strong> / <strong>1.31</strong></td>
+              </tr>
+              <tr class="group-row"><td colspan="6">Verifier Selection (+PRM-7B / Unit Tests / Self-Rating)</td></tr>
+              <tr>
+                <td>EGB (+Verifier)</td>
+                <td>69.4 / .612</td>
+                <td>69.4 / .612</td>
+                <td>15.0 / <strong>2.74k</strong></td>
+                <td>43.1 / .447</td>
+                <td>4.44 / 1.22</td>
+              </tr>
+              <tr>
+                <td>DeepConf (+Verifier)</td>
+                <td>72.6 / .412</td>
+                <td>72.6 / .412</td>
+                <td>15.0 / 2.95k</td>
+                <td>44.3 / .439</td>
+                <td>4.41 / 1.20</td>
+              </tr>
+              <tr>
+                <td>Adaptive-SC (+Verifier)</td>
+                <td><strong>76.2</strong> / .459</td>
+                <td><strong>76.2</strong> / .459</td>
+                <td><strong>21.7</strong> / 6.54k</td>
+                <td>46.7 / .842</td>
+                <td><strong>4.51</strong> / 1.24</td>
+              </tr>
+              <tr class="ours-plus">
+                <td>CoRe (Gate + i.i.d., +Verifier)</td>
+                <td>75.2 / <strong>.224</strong></td>
+                <td>75.0 / <strong>.218</strong></td>
+                <td><strong>21.7</strong> / 5.47k</td>
+                <td><strong>47.9</strong> / <strong>.237</strong></td>
+                <td>4.46 / 1.25</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-caption">
+            <strong>Table 3 summary:</strong> Cross-distribution gating cuts FCSR by 1.8–3.5× across all five tasks. Even a tiny <strong>1.5B prior</strong> matches the 7B prior on MATH (75.0% +PRM at −30% E2E tokens vs. Best-of-N), and Vote-Only CoRe-Search beats Full-K SC on AIME (23.3% vs. 21.7%) and WildBench (4.46 vs. 4.40).
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Ablations -->
+      <div id="res-ablation" class="tab-panel">
+        <div class="table-wrap">
+          <table class="results">
+            <thead>
+              <tr>
+                <th>Ablation Variant</th>
+                <th>BlocksWorld<br/>Acc ↑ / FCSR ↓</th>
+                <th>AIME<br/>Acc / Ora</th>
+                <th>MATH (7B)<br/>Acc / Ora</th>
+                <th>MATH (1.5B)<br/>Acc ↑</th>
+                <th>Gate Audit<br/>AUROC<sub>low</sub> ↑ / FCSR ↓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="ours-plus">
+                <td>Full CoRe-Search</td>
+                <td><strong>35.3</strong> / <strong>.030</strong></td>
+                <td>16.7 / 21.7</td>
+                <td>74.2 / 78.4</td>
+                <td>74.6</td>
+                <td><strong>.695</strong> / <strong>.224</strong></td>
+              </tr>
+              <tr>
+                <td>Single-policy gate (mean H<sub>post</sub>)</td>
+                <td>2.0 / .899</td>
+                <td>13.3 / 18.3</td>
+                <td>72.0 / 76.0</td>
+                <td>72.6</td>
+                <td>.568 / .288</td>
+              </tr>
+              <tr>
+                <td>Pointwise log-ratio gate (PW-LR)</td>
+                <td>10.7 / .742</td>
+                <td>11.7 / 18.3</td>
+                <td>70.4 / 74.2</td>
+                <td>70.4</td>
+                <td>.563 / .359</td>
+              </tr>
+              <tr>
+                <td>Exact H(π̄<sub>α</sub>) (with α·H<sub>ref</sub>)</td>
+                <td>34.7 / .068</td>
+                <td>15.0 / 18.3</td>
+                <td>72.4 / 76.4</td>
+                <td>72.6</td>
+                <td>.510 / .353</td>
+              </tr>
+              <tr>
+                <td>Matched-rate random gate</td>
+                <td>33.7 / .050</td>
+                <td><strong>18.3</strong> / <strong>25.0</strong></td>
+                <td>71.8 / 73.6</td>
+                <td>71.0</td>
+                <td>.500 / .459</td>
+              </tr>
+              <tr>
+                <td>w/o Lock 2 fork (Gate + i.i.d.)</td>
+                <td>13.3 / .072</td>
+                <td>13.3 / 20.0</td>
+                <td><strong>75.2</strong> / <strong>78.8</strong></td>
+                <td><strong>75.0</strong></td>
+                <td>Same</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-caption">
+            <strong>Table 5 summary:</strong> Every component targets a distinct lock. Dropping cross-distribution gating collapses BlocksWorld from 35.3% to 2.0%, dropping Lock 2 forking cuts it to 13.3%, and removing protected horizon shielding (<em>h</em><sub>protect</sub>=0 vs. 2) drops Qwen3-8B BlocksWorld from 14.0% to 10.7%.
+          </div>
+        </div>
+      </div>
+
+      <!-- Pareto & Scaling Figures -->
+      <div class="two-col equal" style="margin-top: 28px;">
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="assets/figs/fig4_pareto_blocks.png" alt="Figure 4: Pareto Frontiers" />
+          <figcaption>
+            <strong>Figure 4: Runtime &amp; token Pareto frontiers.</strong>
+            (a) BlocksWorld Dual-vLLM runtime vs. solve rate. (b) Unified-pool MATH (1.5B→7B) under Vote-only and +PRM-7B selectors.
+            <span class="zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="assets/figs/fig5_scaling_ablations.png" alt="Figure 5: Scaling & Ablations" />
+          <figcaption>
+            <strong>Figure 5: Exploration–execution asymmetry.</strong>
+            Weak-to-strong probing (1.5B→7B / frontier) unlocks collapsed stronger solvers, whereas strong-to-weak prefixing yields bounded gains due to solver execution limits.
+            <span class="zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section id="cases" class="band">
+    <div class="container">
+      <span class="section-kicker">Qualitative Analysis</span>
+      <h2 class="section-title">Qualitative Case Studies</h2>
+      <p class="section-sub">
+        Step-by-step traces showing how CoRe-Search catches silent collapse, pivots onto erased trajectories, and protects non-monotonic recovery.
+      </p>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="case-ab">Cases A &amp; B · Planning &amp; Math</button>
+        <button class="tab-btn" data-tab="case-cd">Cases C &amp; D · Black-Box &amp; Shielding</button>
+      </div>
+
+      <div id="case-ab" class="tab-panel active">
+        <div class="case-panel-card">
+          <img src="assets/figs/fig6a_cases_ab.png" alt="Figure 6a: Case Studies A & B" />
+          <div class="case-cap">
+            <strong>Cases A &amp; B:</strong> Escaping confident dead-ends in BlocksWorld planning and competition mathematics via cross-distribution divergence detection and anchored pivot forking.
+            <span class="zoom-hint">(Click image to view full resolution)</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="case-cd" class="tab-panel">
+        <div class="case-panel-card">
+          <img src="assets/figs/fig6b_cases_cd.png" alt="Figure 6b: Case Studies C & D" />
+          <div class="case-cap">
+            <strong>Cases C &amp; D:</strong> Cross-family black-box API probing and protected-horizon recovery overcoming verifier typicality bias.
+            <span class="zoom-hint">(Click image to view full resolution)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX -->
+  <section id="bibtex" class="band soft">
+    <div class="container">
+      <span class="section-kicker">Citation</span>
+      <h2 class="section-title">BibTeX</h2>
+      <p class="section-sub">If you find CoRe-Search useful in your research, please consider citing our paper.</p>
+      <div class="bib-wrap">
+        <button id="copy-bib" class="copy-btn">Copy BibTeX</button>
+        <pre id="bibtex-code">@article{yuan2026coresearch,
+  title={When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling},
+  author={Yuan, Jiahao and Wang, Ziyang and Zheng, Chunhang and Wu, Jinyang and Yan, Siyu and Wang, Xinglin and Cui, Zhiqing and Wang, Hanqing and Wang, Yue and Ma, Kai},
+  journal={arXiv preprint arXiv:2612.44885},
+  year={2026}
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <strong>NoesisThink-AI Lab</strong> ·
+      <a href="https://github.com/NoesisThink-AI-lab/CoRe-Search" target="_blank" rel="noopener">GitHub Repository</a> ·
+      <a href="https://arxiv.org/abs/2612.44885" target="_blank" rel="noopener">arXiv:2612.44885</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="Expanded figure" />
   </div>
-</footer>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+  <script src="assets/app.js"></script>
+</body>
+</html>
